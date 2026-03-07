@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farooque Ali - Frontend & MERN Stack Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="#home">Farooque<span>.Dev</span></a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <button id="themeToggle" class="theme-toggle" title="Toggle Dark Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-code"></i> Welcome to My Portfolio
+                </div>
+                <h1 class="hero-title">Hi, I'm <span class="gradient-text">Farooque Ali</span></h1>
+                <div class="hero-subtitle-container">
+                    <p class="hero-subtitle">I'm a </p>
+                    <span class="animated-text" id="animatedText">Frontend Developer (Next.js & React)</span>
+                </div>
+                <p class="hero-intro">Crafting elegant, high-performance web applications using Next.js, React, TypeScript, and modern web technologies. Currently a Frontend Developer Intern at WholCure, building scalable and responsive user interfaces.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary btn-lg" onclick="document.getElementById('projects').scrollIntoView({behavior: 'smooth'})">
+                        <i class="fas fa-briefcase"></i> View My Work
+                    </button>
+                    <a href="#contact" class="btn btn-secondary btn-lg">
+                        <i class="fas fa-envelope"></i> Get In Touch
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-container">
+                    <div class="profile-placeholder">
+                        <img src="image/farooq.png" alt="Farooque Ali - Profile">
+                    </div>
+                    <div class="floating-shape shape-1"></div>
+                    <div class="floating-shape shape-2"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Who Am I?</h3>
+                    <p>I'm a <strong>Computer Science graduate</strong> (January 2022 – January 2026) from the <strong>University of Sindh, Jamshoro</strong>, with hands-on experience in modern web development. I specialize in building scalable frontend interfaces using <strong>Next.js, React.js, and TypeScript</strong>, along with secure backend systems using <strong>Node.js, Express.js, and MongoDB</strong>.</p>
+                    
+                    <h3>What I Do</h3>
+                    <p>I have practical experience developing <strong>RESTful APIs</strong>, implementing <strong>JWT-based authentication</strong>, designing optimized database schemas, and following <strong>MVC architecture</strong>. I focus on writing clean, maintainable code and building production-ready applications.</p>
+                    
+                    <h3>My Expertise</h3>
+                    <ul class="about-list">
+                        <li><strong>Frontend Development:</strong> Building scalable, responsive UIs with Next.js, React, TypeScript, and modern styling solutions (Tailwind CSS, shadcn/ui)</li>
+                        <li><strong>Backend Development:</strong> Developing secure RESTful APIs with Node.js, Express.js, authentication, and database optimization</li>
+                        <li><strong>Full-Stack Development:</strong> Creating complete web applications using the MERN stack with clean architecture</li>
+                        <li><strong>Database Design:</strong> Designing optimized MongoDB schemas and SQL databases for scalability</li>
+                        <li><strong>Problem Solving:</strong> Turning complex requirements into elegant, maintainable solutions</li>
+                    </ul>
+                    
+                    <h3>Career Goal</h3>
+                    <p>I am seeking an <strong>entry-level Frontend, Backend, or Full-Stack Developer opportunity</strong> where I can contribute to real-world projects and grow as a software engineer.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <h3>12+</h3>
+                        <p>Projects Completed</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>3+</h3>
+                        <p>Internships Completed</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>100%</h3>
+                        <p>Responsive Design</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>15+</h3>
+                        <p>Technologies</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">My Skills</h2>
+            <div class="skills-grid">
+                <!-- Frontend Skills -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Frontend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>HTML</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>CSS</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>JavaScript</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>React</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>Next.js</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>TypeScript</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>Tailwind CSS</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>Bootstrap</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>shadcn/ui</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend Skills -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-server"></i> Backend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>Node.js</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>Express.js</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>MongoDB</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>MySQL</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>PostgreSQL</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>Python</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>PHP</span>
+                                <span>70%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 70%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools & Other -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-tools"></i> Tools & Other</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>Git & GitHub</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>VS Code</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>Postman</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1: To-Do App -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="image/e-cart-web.png" alt="To-Do App" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22%3E%3Crect fill=%22%23e0e0e0%22 width=%22300%22 height=%22200%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-family=%22Arial%22 font-size=%2224%22 fill=%22%23999%22%3ETo-Do App%3C/text%3E%3C/svg%3E'">
+                    </div>
+                    <div class="project-content">
+                        <h3>E-Commerce Website</h3>
+                        <p>A responsive e-commerce platform with product listings, cart functionality, user authentication, and payment integration.</p>
+                        <div class="tech-stack">
+                            <span class="tech-badge">React.js</span>
+                            <span class="tech-badge">Tailwind CSS</span>
+                            <span class="tech-badge">Node.js</span>
+                            <span class="tech-badge">Express.js</span>
+                            <span class="tech-badge">MongoDB</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn-small btn-primary">View Project</a>
+                            <a href="https://github.com/FarooqueAli980/e-commerce-website" class="btn-small btn-secondary">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Weather App -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="image/starayza web.png" alt="E-commerce website " onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22%3E%3Crect fill=%22%23e0e0e0%22 width=%22300%22 height=%22200%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-family=%7BArial}%7D font-size=%7B18}%7D fill=%7B#999}%7DBaloch Academic Website%3C/text%3E%3C/svg%3E'">
+                    </div>
+                    <div class="project-content">
+                        <h3>E-commerce website</h3>
+                        <p>A responsive e-commerce website with product listings, cart functionality, user authentication, and payment integration.</p>
+                        <div class="tech-stack">
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">Tailwind CSS</span>
+                            <span class="tech-badge">Node.js</span>
+                            <span class="tech-badge">Express.js</span>
+                            <span class="tech-badge">MongoDB</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/FarooqueAli980/Sitarayza_Ecommerce_Store-main" class="btn-small btn-primary">View Project</a>
+                            <a href="https://github.com/FarooqueAli980/Sitarayza_Ecommerce_Store-main" class="btn-small btn-secondary">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Renting Website -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="image/rental.png" alt="Renting Website" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22%3E%3Crect fill=%22%23e0e0e0%22 width=%22300%22 height=%22200%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-family=%22Arial%22 font-size=%2220%22 fill=%22%23999%22%3ERenting Website%3C/text%3E%3C/svg%3E'">
+                    </div>
+                    <div class="project-content">
+                        <h3>Renting Website (FYP)</h3>
+                        <p>Final Year Project: Complete property rental platform with listing management, user authentication, booking system, and payment integration.</p>
+                        <div class="tech-stack">
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">Node.js</span>
+                            <span class="tech-badge">MongoDB</span>
+                            <span class="tech-badge">Express</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="" class="btn-small btn-primary">View Project</a>
+                            <a href="#" class="btn-small btn-secondary">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: E-commerce Website -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="image/times project.png" alt="E-commerce Website" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22%3E%3Crect fill=%22%23e0e0e0%22 width=%22300%22 height=%22200%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-family=%22Arial%22 font-size=%2220%22 fill=%22%23999%22%3EE-commerce Website%3C/text%3E%3C/svg%3E'">
+                    </div>
+                    <div class="project-content">
+                        <h3>Baku Touresm</h3>
+                        <p>This  website is for Times Acedemy i made this website attractive  and user Responsive  .</p>
+                        <div class="tech-stack">
+                            <span class="tech-badge">HTMl</span>
+                            <span class="tech-badge">JavaScript</span>
+                            <span class="tech-badge">CSS</span>
+                            <span class="tech-badge">Bootstraip</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/FarooqueAli980/Landing-Page-Baku-To" class="btn-small btn-primary">View Project</a>
+                            <a href="#" class="btn-small btn-secondary">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="image/BalochAcedmic.png" alt="Baloch Academic Website" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22%3E%3Crect fill=%22%23e0e0e0%22 width=%22300%22 height=%22200%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-family=%22Arial%22 font-size=%2216px%  fill=% 999 % 3EBaloch Academic Website % 3C / text % 3E % 3C / svg % 3E'">
+                    </div>
+                    <div class="project-content">
+                        <h3>Baloch Academic Task</h3>
+                        <p>Modern academic website with course information, faculty profiles, and event announcements.</p>
+                        <div class="tech-stack">
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">JavaScript</span>
+                            <span class="tech-badge">CSS</span>
+                            <span class="tech-badge">Bootstrap</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn-small btn-primary">View Project</a>
+                            <a href="#" class="btn-small btn-secondary">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="image/crud.png" alt="Backend Api" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22%3E%3Crect fill=%22%23e0e0e0%22 width=%22300%22 height=%22200%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-family=%22Arial%22 font-size=%2216px%  fill=% 999 % 3EBaloch Academic Website % 3C / text % 3E % 3C / svg % 3E'">
+                    </div>
+                    <div class="project-content">
+                        <h3>Backend API</h3>
+                        <p>Backend API for managing user data and authentication.</p>
+                        <div class="tech-stack">
+                            <span class="tech-badge">Node.js</span>
+                            <span class="tech-badge">EJS</span>
+                            <span class="tech-badge">Express.js</span>
+                            <span class="tech-badge">MongoDB</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn-small btn-primary">View Project</a>
+                            <a href="#" class="btn-small btn-secondary">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Experience Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <h2 class="section-title">Education & Experience</h2>
+            <div class="edu-exp-grid">
+                <!-- Education -->
+                <div class="edu-exp-card">
+                    <h3><i class="fas fa-graduation-cap"></i> Education</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h4>BS Computer Science</h4>
+                                <p class="timeline-date">January 2022 - January 2026</p>
+                                <p class="timeline-description">University of Sindh, Jamshoro</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience -->
+                <div class="edu-exp-card">
+                    <h3><i class="fas fa-briefcase"></i> Experience</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h4>Frontend Developer Intern – WholCure</h4>
+                                <p class="timeline-date">02/2026 – Present</p>
+                                <p class="timeline-description">Developing scalable and responsive user interfaces using Next.js and TypeScript. Building reusable, component-based UI architecture with Tailwind CSS and shadcn/ui. Collaborating with team members using Git & GitHub. Optimizing UI performance and improving responsiveness.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h4>Frontend Intern (React.js) – HexSoftware</h4>
+                                <p class="timeline-date">1 Month Internship</p>
+                                <p class="timeline-description">Developed reusable React.js components. Integrated backend APIs. Managed state and improved UI structure. Used Git for version control and collaboration.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h4>Web Development Intern – Code Pro Software & Web Services</h4>
+                                <p class="timeline-date">Sep 2025 – Dec 2025</p>
+                                <p class="timeline-description">Contributed to production-level web applications using Node.js, Express.js, React.js, and MongoDB. Designed scalable RESTful APIs with secure authentication and role-based access control. Integrated payment gateways and external APIs. Optimized database queries and backend performance. Followed clean code practices and modular architecture.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">My Services</h2>
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Frontend Website Development</h3>
+                    <p>Create beautiful, responsive websites with modern HTML, CSS, and JavaScript. Focus on user experience and performance.</p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>Landing Page Design</h3>
+                    <p>Design stunning landing pages that convert visitors into customers. Eye-catching layouts with clear CTAs.</p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <h3>MERN Stack Web Applications</h3>
+                    <p>Build full-stack applications using MongoDB, Express, React, and Node.js. From database to frontend.</p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-wrench"></i>
+                    </div>
+                    <h3>Website Fixing & Optimization</h3>
+                    <p>Fix bugs, optimize performance, improve SEO, and enhance existing websites for better user experience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Connect</h3>
+                    <p>Have a project in mind or want to collaborate? Feel free to reach out. I'm always excited to work on new challenges.</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p><a href="mailto:farooqueali980@gmail.com">farooqueali980@gmail.com</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone / WhatsApp</h4>
+                                <p><a href="tel:+923480337841">+92 348 0337841</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-linkedin"></i>
+                            <div>
+                                <h4>LinkedIn</h4>
+                                <p><a href="https://www.linkedin.com/in/farooque-ali-5b5ba9317" target="_blank">linkedin.com/in/farooque-ali</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fab fa-github"></i>
+                            <div>
+                                <h4>GitHub</h4>
+                                <p><a href="https://github.com/FarooqueAli980" target="_blank">github.com/FarooqueAli980</a></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <h4>Follow Me</h4>
+                        <div class="social-icons">
+                            <a href="https://www.linkedin.com/in/farooque-ali-5b5ba9317" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="https://github.com/FarooqueAli980" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                            <!-- <a href="https://twitter.com" target="_blank" title="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="https://instagram.com" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a> -->
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Your name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required placeholder="your@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required placeholder="Subject">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required placeholder="Your message here..." rows="6"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Farooque Ali. All rights reserved.</p>
+                <div class="footer-social">
+                    <a href="https://www.linkedin.com/in/farooque-ali-5b5ba9317" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/FarooqueAli980" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+                </div>
+                <p>Built with HTML, CSS & <i class="fas fa-heart"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
